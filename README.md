@@ -10,9 +10,11 @@
 
 <div align="center">
 
-  <a href="https://github.com/HelenaNascimento">
-    <img src="https://readme-typing-svg.demolab.com/?color=A01FDF&size=28&center=true&vCenter=true&width=1000&lines=Oi%2C+obrigada+por+aparecer!;Bacharel+em+SI;Analista+de+Dados%2C+Automa%C3%A7%C3%A3o+de+Processos+e+BD" alt="Oi, obrigada por aparecer! Bacharel em SI. Analista de Dados, Automação de Processos e BD"/>
-  </a>
+<a href="https://github.com/HelenaNascimento">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=45&text=Oi%2C%20obrigada%20por%20aparecer!&fontSize=24&fontColor=A01FDF" alt="Oi, obrigada por aparecer!"/><br>
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=45&text=Bacharel%20em%20SI&fontSize=24&fontColor=A01FDF" alt="Bacharel em SI"/><br>
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=45&text=Analista%20de%20Dados%2C%20Automa%C3%A7%C3%A3o%20de%20Processos%20e%20BD&fontSize=20&fontColor=A01FDF" alt="Analista de Dados, Automação de Processos e BD"/>
+</a>
 
   <br><br>
 
