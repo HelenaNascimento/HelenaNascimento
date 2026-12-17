@@ -6,16 +6,13 @@
 <a href="https://github.com/HelenaNascimento"><img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=FF00FF&height=180&section=header&text=Olá,+Bem+-+Vindo(a)+🎉&fontSize=30&fontColor=FFFFFF&animation=twinkling&fontAlignY=35"/></a>
 
 <div align="center">
-  
-  [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=A01FDF&size=35&center=true&vCenter=true&width=1000&lines=Oi,+obrigada+por+aparecer!;+Bacharel+em+SI;+Analista+de+Dados,+Automação+de+Processos+e+BD)](https://github.com/HelenaNascimento)
+
 
 </div>
 
 </br>
 
 <div align="center">
-
-(https://github-readme-activity-graph.vercel.app/graph?username=HelenaNascimento&bg_color=0a0c10&color=A01FDF&line=4CAF50&point=8BC34A&area=true&hide_border=false)](https://github.com/HelenaNascimento)
 
 </div>
 
