@@ -18,7 +18,6 @@
 
   <img src="https://capsule-render.vercel.app/api?type=transparent&height=50&text=A%20LITTLE%20ABOUT%20MY%20STUDY%20FOCUS&fontSize=22&fontColor=FF00FF" alt="A little about my study focus"/>
   <br>
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&duration=3500&pause=1500&color=4CAF50&center=true&vCenter=true&width=450&lines=Banco+de+Dados;Python;Automa%C3%A7%C3%A3o" alt="Banco de Dados, Python, Automação"/>
 
   <br><br>
 
